@@ -1,0 +1,7 @@
+"Airline","Prior_P_Airline","Likelihood_P_Delay_Given_Airline","Evidence_P_Delay","Posterior_Bayes_P_Airline_Given_Delay","Posterior_Empirical_P_Airline_Given_Delay","Verification_Delta"
+"Indigo",0.3781,0.2489,0.288,0.3268,0.3268,0
+"Air India",0.1495,0.3818,0.288,0.1982,0.1982,0
+"SpiceJet",0.1124,0.3657,0.288,0.1427,0.1427,0
+"Vistara",0.1442,0.2779,0.288,0.1391,0.1391,0
+"Air Asia",0.1231,0.2941,0.288,0.1257,0.1257,0
+"Go Air",0.0927,0.2099,0.288,0.0676,0.0676,0

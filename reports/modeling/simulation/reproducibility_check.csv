@@ -1,0 +1,4 @@
+"Run","Seed","Bitwise_Identical_To_Run1","Simulated_Mean","Simulated_SD","P_ge_10","P_ge_20"
+"Run 1 (Seed 42)",42,TRUE,28.4016,3.96591607185892,1,0.989
+"Run 2 (Seed 42)",42,TRUE,28.4016,3.96591607185892,1,0.989
+"Run 3 (Seed 123)",123,FALSE,28.4004,3.93502583000776,1,0.9896

@@ -1,0 +1,4 @@
+"Flight_Risk_Profile","Flight_Summary","Raw_Delay_Probability","Calibrated_Delay_Probability","Risk_Category","Top_Influential_Factors","Ground_Truth_Outcome"
+"Low_Risk","Air Asia (BLR->BOM) @ 05:00 on Tuesday",0.013,0,"Very Low","UP: Scheduled_Departure_Hour (5, +6.1%) | DOWN: weather__hourly__humidity (90, -3.2%); Passenger.Load.Factor (84.3, -2.5%)","On-Time"
+"Moderate_Risk","Air India (BOM->DEL) @ 08:00 on Wednesday",0.3993,0.3591,"Moderate","UP: Scheduled_Departure_Hour (8, +14.6%); Scheduled_Duration_Minutes (135, +6.1%) | DOWN: weather__hourly__humidity (90, -12.2%); From (BOM, -11.8%)","Delayed (>=15 min)"
+"High_Risk","Air India (BOM->DEL) @ 18:00 on Wednesday",0.8841,1,"Very High","UP: Scheduled_Departure_Hour (18, +40%); weather__hourly__humidity (59, +17.7%) | DOWN: Scheduled_Duration_Minutes (145, -7.9%); Is_Weekend (0, -6.4%)","Delayed (>=15 min)"

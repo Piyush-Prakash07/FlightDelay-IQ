@@ -1,0 +1,7 @@
+"Subgroup","Num_Flights","Mean_Predicted_Prob","Observed_Delay_Rate","Brier_Score","Calibration_Bias","Bias_Direction"
+"Indigo",829,0.2477,0.2328,0.1348,-0.0149,"Well-Calibrated (±3%)"
+"Air India",313,0.3715,0.3866,0.1754,0.0151,"Well-Calibrated (±3%)"
+"Vistara",281,0.2727,0.2989,0.1532,0.0262,"Well-Calibrated (±3%)"
+"Air Asia",260,0.269,0.3077,0.1668,0.0387,"Underestimates Risk"
+"SpiceJet",251,0.3671,0.3625,0.1831,-0.0046,"Well-Calibrated (±3%)"
+"Go Air",194,0.1982,0.2268,0.1605,0.0286,"Well-Calibrated (±3%)"

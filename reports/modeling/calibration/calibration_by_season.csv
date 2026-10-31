@@ -1,0 +1,5 @@
+"Subgroup","Num_Flights","Mean_Predicted_Prob","Observed_Delay_Rate","Brier_Score","Calibration_Bias","Bias_Direction"
+"Post-Monsoon",1612,0.2705,0.2761,0.1512,0.0056,"Well-Calibrated (±3%)"
+"Winter",417,0.3432,0.3645,0.1748,0.0213,"Well-Calibrated (±3%)"
+"Monsoon",57,0.2279,0.1754,0.151,-0.0525,"Overestimates Risk"
+"Summer",42,0.1576,0.1429,0.1191,-0.0147,"Well-Calibrated (±3%)"

@@ -1,0 +1,30 @@
+"Column","Explicit_NA_Count","Empty_String_Count","Sentinel_Neg1_Count","Missing_Percentage"
+"Used Date",0,0,0,0
+"From",0,0,0,0
+"To",0,0,0,0
+"Airline",0,0,0,0
+"Scheduled Departure",0,0,0,0
+"SDEP",0,0,0,0
+"Departure",0,0,76,0
+"DEP",0,0,76,0
+"Scheduled Arrival",0,0,0,0
+"SARR",0,0,0,0
+"Arrival",0,0,157,0
+"ARR",0,0,76,0
+"Departure Delay",0,0,326,0
+"Arrival Delay",0,0,206,0
+"Status",0,0,0,0
+"Distance",0,0,0,0
+"Passenger Load Factor",0,0,0,0
+"Airline Rating",0,0,0,0
+"Airport Rating",0,0,0,0
+"Market Share",0,0,0,0
+"OTP Index",0,0,0,0
+"weather__hourly__windspeedKmph",0,0,0,0
+"weather__hourly__weatherDesc__value",0,0,0,0
+"weather__hourly__precipMM",0,0,0,0
+"weather__hourly__humidity",0,0,0,0
+"weather__hourly__visibility",0,0,0,0
+"weather__hourly__pressure",0,0,0,0
+"weather__hourly__cloudcover",0,0,0,0
+"Category",0,0,0,0

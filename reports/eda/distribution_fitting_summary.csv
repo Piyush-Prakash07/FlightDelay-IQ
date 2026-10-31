@@ -1,0 +1,4 @@
+"Distribution","Parameters","Log_Likelihood","AIC","BIC","KS_Statistic_D","KS_p_value","Best_Fit_Rank"
+"Exponential","rate = 0.02795",-23661,47324.01,47330.56,0.0998,"< 2.2e-16",3
+"Gamma","shape = 0.8548, rate = 0.0239",-23616.89,47237.78,47250.88,0.0689,"< 2.2e-16",2
+"Log-Normal","meanlog = 2.8891, sdlog = 1.2372",-23368.4,46740.8,46753.9,0.0405,"8.681e-08",1

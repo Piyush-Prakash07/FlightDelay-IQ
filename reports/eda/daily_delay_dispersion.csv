@@ -1,0 +1,6 @@
+"Metric","Value"
+"Total Operational Days","246"
+"Mean Daily Delays (E[Y])","12.451"
+"Variance of Daily Delays (Var(Y))","373.122"
+"Dispersion Ratio (Var/Mean)","29.967"
+"Statistical Diagnosis","Severe Overdispersion -> Negative Binomial Model Appropriate"

@@ -1,0 +1,38 @@
+"Feature_Group","Group_Value","Total_Flights","Delayed_Flights","On_Time_Flights","Delay_Probability","Delay_Percentage"
+"Airline","Air India",1590,607,983,0.3818,38.18
+"Airline","SpiceJet",1195,437,758,0.3657,36.57
+"Airline","Air Asia",1309,385,924,0.2941,29.41
+"Airline","Vistara",1533,426,1107,0.2779,27.79
+"Airline","Indigo",4021,1001,3020,0.2489,24.89
+"Airline","Go Air",986,207,779,0.2099,20.99
+"Route","DEL-HYD",2036,781,1255,0.3836,38.36
+"Route","BOM-DEL",1027,389,638,0.3788,37.88
+"Route","CCU-DEL",2181,730,1451,0.3347,33.47
+"Route","BLR-DEL",2883,631,2252,0.2189,21.89
+"Route","BLR-BOM",2507,532,1975,0.2122,21.22
+"Origin Airport","DEL",2036,781,1255,0.3836,38.36
+"Origin Airport","BOM",1027,389,638,0.3788,37.88
+"Origin Airport","CCU",2181,730,1451,0.3347,33.47
+"Origin Airport","BLR",5390,1163,4227,0.2158,21.58
+"Destination Airport","HYD",2036,781,1255,0.3836,38.36
+"Destination Airport","DEL",6091,1750,4341,0.2873,28.73
+"Destination Airport","BOM",2507,532,1975,0.2122,21.22
+"Departure Time Slot","Evening Peak",2602,998,1604,0.3836,38.36
+"Departure Time Slot","Night",2060,693,1367,0.3364,33.64
+"Departure Time Slot","Afternoon",1323,415,908,0.3137,31.37
+"Departure Time Slot","Morning Peak",2902,773,2129,0.2664,26.64
+"Departure Time Slot","Early Morning",1747,184,1563,0.1053,10.53
+"Season","Winter",2162,744,1418,0.3441,34.41
+"Season","Post-Monsoon",8057,2253,5804,0.2796,27.96
+"Season","Monsoon",230,42,188,0.1826,18.26
+"Season","Summer",185,24,161,0.1297,12.97
+"Precipitation (> 0mm)","1",891,263,628,0.2952,29.52
+"Precipitation (> 0mm)","0",9743,2800,6943,0.2874,28.74
+"Heavy Rain (>= 5mm)","1",150,44,106,0.2933,29.33
+"Heavy Rain (>= 5mm)","0",10484,3019,7465,0.288,28.8
+"Low Visibility (< 5km)","0",10590,3053,7537,0.2883,28.83
+"Low Visibility (< 5km)","1",44,10,34,0.2273,22.73
+"High Wind (>= 20km/h)","0",9702,2824,6878,0.2911,29.11
+"High Wind (>= 20km/h)","1",932,239,693,0.2564,25.64
+"Composite Adverse Weather","0",9592,2790,6802,0.2909,29.09
+"Composite Adverse Weather","1",1042,273,769,0.262,26.2

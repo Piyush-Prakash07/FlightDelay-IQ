@@ -1,0 +1,30 @@
+"Column","Unique_Count","Cardinality_Ratio"
+"Used Date",246,0.022952
+"From",4,0.000373
+"To",3,0.00028
+"Airline",7,0.000653
+"Scheduled Departure",200,0.01866
+"SDEP",200,0.01866
+"Departure",1442,0.13454
+"DEP",1286,0.119985
+"Scheduled Arrival",203,0.01894
+"SARR",203,0.01894
+"Arrival",1353,0.126236
+"ARR",1353,0.126236
+"Departure Delay",280,0.026124
+"Arrival Delay",324,0.03023
+"Status",2,0.000187
+"Distance",5,0.000467
+"Passenger Load Factor",41,0.003825
+"Airline Rating",5,0.000467
+"Airport Rating",3,0.00028
+"Market Share",49,0.004572
+"OTP Index",35,0.003266
+"weather__hourly__windspeedKmph",36,0.003359
+"weather__hourly__weatherDesc__value",20,0.001866
+"weather__hourly__precipMM",16,0.001493
+"weather__hourly__humidity",91,0.00849
+"weather__hourly__visibility",17,0.001586
+"weather__hourly__pressure",32,0.002986
+"weather__hourly__cloudcover",99,0.009237
+"Category",5,0.000467

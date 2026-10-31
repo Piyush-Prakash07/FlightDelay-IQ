@@ -1,0 +1,40 @@
+# ==============================================================================
+# FlightDelayIQ - Git Ignore Configuration
+# ==============================================================================
+
+# R Session and History
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+
+# RStudio Local State
+.Rproj.user/
+
+# Environment and Secrets (API Keys, Credentials)
+.Renviron
+.env
+*.env
+
+# Temporary and Scratch Files
+*.tmp
+*.temp
+*~
+scratch/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# IDE and Editor Directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

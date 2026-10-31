@@ -1,0 +1,6 @@
+"Subgroup","Num_Flights","Mean_Predicted_Prob","Observed_Delay_Rate","Brier_Score","Calibration_Bias","Bias_Direction"
+"BLR-DEL",541,0.2169,0.1996,0.1172,-0.0173,"Well-Calibrated (±3%)"
+"BLR-BOM",531,0.2048,0.2109,0.127,0.0061,"Well-Calibrated (±3%)"
+"DEL-HYD",434,0.3592,0.3894,0.189,0.0302,"Underestimates Risk"
+"CCU-DEL",425,0.3418,0.3341,0.1823,-0.0077,"Well-Calibrated (±3%)"
+"BOM-DEL",197,0.363,0.4162,0.2029,0.0532,"Underestimates Risk"

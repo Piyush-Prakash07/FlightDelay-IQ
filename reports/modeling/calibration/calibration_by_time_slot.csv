@@ -1,0 +1,6 @@
+"Subgroup","Num_Flights","Mean_Predicted_Prob","Observed_Delay_Rate","Brier_Score","Calibration_Bias","Bias_Direction"
+"Morning Peak",581,0.2529,0.2582,0.1302,0.0053,"Well-Calibrated (±3%)"
+"Evening Peak",481,0.3711,0.3867,0.1932,0.0156,"Well-Calibrated (±3%)"
+"Night",433,0.3295,0.3487,0.1961,0.0192,"Well-Calibrated (±3%)"
+"Early Morning",353,0.1215,0.0963,0.0808,-0.0252,"Well-Calibrated (±3%)"
+"Afternoon",280,0.3134,0.3286,0.1723,0.0152,"Well-Calibrated (±3%)"

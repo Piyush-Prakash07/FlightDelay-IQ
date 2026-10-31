@@ -1,0 +1,737 @@
+/* ==============================================================================
+ * FlightDelayIQ - Modern Aviation Intelligence Dashboard Stylesheet
+ * Responsive, Anti-Collision, High-Performance UI Design System
+ * ============================================================================== */
+
+:root {
+  --primary-navy: #0b1329;
+  --secondary-navy: #152238;
+  --slate-dark: #1e293b;
+  --slate-light: #f8fafc;
+  --card-bg: #ffffff;
+  --accent-blue: #2563eb;
+  --accent-blue-hover: #1d4ed8;
+  --accent-cyan: #06b6d4;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --border-light: #f1f5f9;
+  
+  /* Semantic Risk Tokens */
+  --risk-vlow: #10b981;
+  --risk-vlow-bg: #ecfdf5;
+  --risk-vlow-border: #a7f3d0;
+  
+  --risk-low: #059669;
+  --risk-low-bg: #f0fdf4;
+  --risk-low-border: #bbf7d0;
+  
+  --risk-mod: #d97706;
+  --risk-mod-bg: #fffbeb;
+  --risk-mod-border: #fde68a;
+  
+  --risk-high: #ea580c;
+  --risk-high-bg: #fff7ed;
+  --risk-high-border: #fed7aa;
+  
+  --risk-vhigh: #dc2626;
+  --risk-vhigh-bg: #fef2f2;
+  --risk-vhigh-border: #fecaca;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: var(--text-dark);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ------------------------------------------------------------------------------
+ * Navigation Bar (Glassmorphism & Anti-Collision Wrapping)
+ * ------------------------------------------------------------------------------ */
+.navbar {
+  background: rgba(11, 19, 41, 0.97) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  padding: 0.65rem 1.25rem !important;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.navbar .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: -0.025em;
+  color: #ffffff !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+}
+
+.navbar-brand i {
+  color: #60a5fa !important;
+  font-size: 1.35rem;
+  filter: drop-shadow(0 0 6px rgba(96, 165, 250, 0.5));
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.nav-link {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #94a3b8 !important;
+  padding: 0.45rem 0.85rem !important;
+  border-radius: 8px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.nav-link i, .nav-link svg {
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  color: #ffffff !important;
+  background-color: var(--accent-blue) !important;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+}
+
+/* ------------------------------------------------------------------------------
+ * Main Page Container Spacing (100% Full Width Coverage)
+ * ------------------------------------------------------------------------------ */
+.bslib-page-navbar {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.bslib-page-navbar > .tab-content {
+  padding: 1.25rem 1.5rem 2.5rem 1.5rem !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+.container-fluid {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+}
+
+/* ------------------------------------------------------------------------------
+ * Cards & Layout Containers (Clean Grid, No Overlapping Margins)
+ * ------------------------------------------------------------------------------ */
+.bslib-grid, .bslib-layout-columns {
+  gap: 1.25rem !important;
+  margin-bottom: 1.25rem !important;
+  align-items: stretch;
+}
+
+.card {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  margin-bottom: 0 !important; /* Rely entirely on CSS grid gap to prevent margin collision */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
+
+.card-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-light);
+  padding: 0.95rem 1.25rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--secondary-navy);
+  flex-shrink: 0;
+}
+
+.card-header .card-subtitle {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 3px;
+  line-height: 1.3;
+}
+
+.card-body {
+  padding: 1.25rem;
+  flex: 1 1 auto;
+}
+
+/* ------------------------------------------------------------------------------
+ * Value Boxes (Zero Collision with Showcase Icons)
+ * ------------------------------------------------------------------------------ */
+.bslib-value-box {
+  border-radius: 12px !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--shadow-sm) !important;
+  background: #ffffff !important;
+  overflow: hidden !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.bslib-value-box:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md) !important;
+}
+
+.bslib-value-box .value-box-area {
+  padding: 1.15rem 1.25rem !important;
+  overflow: hidden;
+}
+
+.bslib-value-box .value-box-showcase {
+  max-width: 75px !important;
+  opacity: 0.85;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem !important;
+}
+
+.bslib-value-box .value-box-showcase svg,
+.bslib-value-box .value-box-showcase i {
+  font-size: 2.2rem !important;
+  max-height: 2.5rem;
+  max-width: 2.5rem;
+}
+
+.value-box-title {
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  color: var(--text-muted) !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.value-box-value {
+  font-size: 1.95rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.03em !important;
+  color: var(--secondary-navy) !important;
+  line-height: 1.1 !important;
+  margin-bottom: 0.35rem !important;
+}
+
+/* ------------------------------------------------------------------------------
+ * Hero Banner
+ * ------------------------------------------------------------------------------ */
+.hero-banner {
+  background: linear-gradient(135deg, #0b1329 0%, #172554 50%, #1e293b 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-banner h2 {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  font-size: 1.7rem;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+}
+
+.hero-banner p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  max-width: 900px;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------------------------------------
+ * Probability Gauge (Modern Segmented Track + Anti-Collision Marker)
+ * ------------------------------------------------------------------------------ */
+.risk-gauge-wrapper {
+  width: 100%;
+  max-width: 640px;
+  margin: 2.2rem auto 1rem auto;
+  position: relative;
+}
+
+.risk-gauge-indicator-container {
+  position: absolute;
+  top: -34px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: left 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.risk-gauge-value-pill {
+  background-color: var(--primary-navy);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.82rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+}
+
+.risk-gauge-arrow {
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid var(--primary-navy);
+  margin-top: -1px;
+}
+
+.risk-gauge-track {
+  height: 18px;
+  width: 100%;
+  display: flex;
+  border-radius: 9999px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: #e2e8f0;
+}
+
+.risk-gauge-segment {
+  height: 100%;
+  transition: opacity 0.2s;
+}
+
+.segment-vlow {
+  flex-basis: 15%;
+  background-color: var(--risk-vlow);
+}
+
+.segment-low {
+  flex-basis: 10%;
+  background-color: var(--risk-low);
+}
+
+.segment-mod {
+  flex-basis: 15%;
+  background-color: var(--risk-mod);
+}
+
+.segment-high {
+  flex-basis: 20%;
+  background-color: var(--risk-high);
+}
+
+.segment-vhigh {
+  flex-basis: 40%;
+  background-color: var(--risk-vhigh);
+}
+
+.risk-gauge-ticks {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-top: 6px;
+  padding: 0 2px;
+}
+
+.risk-gauge-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 14px;
+}
+
+.legend-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.pill-vlow  { background: var(--risk-vlow-bg);  color: var(--risk-vlow);  border: 1px solid var(--risk-vlow-border); }
+.pill-low   { background: var(--risk-low-bg);   color: var(--risk-low);   border: 1px solid var(--risk-low-border); }
+.pill-mod   { background: var(--risk-mod-bg);   color: var(--risk-mod);   border: 1px solid var(--risk-mod-border); }
+.pill-high  { background: var(--risk-high-bg);  color: var(--risk-high);  border: 1px solid var(--risk-high-border); }
+.pill-vhigh { background: var(--risk-vhigh-bg); color: var(--risk-vhigh); border: 1px solid var(--risk-vhigh-border); }
+
+/* ------------------------------------------------------------------------------
+ * Risk Badges
+ * ------------------------------------------------------------------------------ */
+.badge-risk {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.8rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.badge-risk-vlow { background-color: var(--risk-vlow-bg); color: var(--risk-vlow); border: 1px solid var(--risk-vlow-border); }
+.badge-risk-low  { background-color: var(--risk-low-bg); color: var(--risk-low); border: 1px solid var(--risk-low-border); }
+.badge-risk-mod  { background-color: var(--risk-mod-bg); color: var(--risk-mod); border: 1px solid var(--risk-mod-border); }
+.badge-risk-high { background-color: var(--risk-high-bg); color: var(--risk-high); border: 1px solid var(--risk-high-border); }
+.badge-risk-vhigh{ background-color: var(--risk-vhigh-bg); color: var(--risk-vhigh); border: 1px solid var(--risk-vhigh-border); }
+
+/* ------------------------------------------------------------------------------
+ * Local Feature Drivers & Lists (Anti-Collision Text & Badges)
+ * ------------------------------------------------------------------------------ */
+.driver-list-group {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.driver-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-light);
+  margin-bottom: 0.4rem;
+  transition: background-color 0.15s;
+}
+
+.driver-item:hover {
+  background-color: #f1f5f9;
+}
+
+.driver-label {
+  font-size: 0.82rem;
+  color: var(--text-dark);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 65%;
+}
+
+.driver-value-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------------------------------------------
+ * Metric Stat Tiles (What-If & Monte Carlo)
+ * ------------------------------------------------------------------------------ */
+.metric-tile {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1rem 0.75rem;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: box-shadow 0.2s ease;
+}
+
+.metric-tile:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.metric-tile-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+  line-height: 1.2;
+}
+
+.metric-tile-value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--secondary-navy);
+  line-height: 1.2;
+}
+
+.metric-tile-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* ------------------------------------------------------------------------------
+ * Preset Flight Scenario Chips
+ * ------------------------------------------------------------------------------ */
+.preset-chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+.preset-chip-btn {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 20px;
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all 0.2s ease;
+}
+
+.preset-chip-btn:hover {
+  background-color: #e2e8f0;
+  border-color: #94a3b8;
+  color: #0f172a;
+  transform: translateY(-1px);
+}
+
+/* ------------------------------------------------------------------------------
+ * Buttons & Interactive Controls
+ * ------------------------------------------------------------------------------ */
+.btn-primary-action {
+  background-color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 0.92rem !important;
+  padding: 0.6rem 1.3rem !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3) !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.btn-primary-action:hover {
+  background-color: var(--accent-blue-hover) !important;
+  border-color: var(--accent-blue-hover) !important;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4) !important;
+  transform: translateY(-1px);
+}
+
+/* ------------------------------------------------------------------------------
+ * Slider & Form Input Enhancements (No Clipped Numbers)
+ * ------------------------------------------------------------------------------ */
+.irs {
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.irs--shiny .irs-bar {
+  background: var(--accent-blue) !important;
+  border-top: 1px solid var(--accent-blue) !important;
+  border-bottom: 1px solid var(--accent-blue) !important;
+}
+
+.irs--shiny .irs-handle {
+  border: 2px solid var(--accent-blue) !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2) !important;
+  width: 16px !important;
+  height: 16px !important;
+  top: 22px !important;
+}
+
+.irs--shiny .irs-single {
+  background: var(--primary-navy) !important;
+  border-radius: 4px !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  padding: 1px 5px !important;
+}
+
+.irs--shiny .irs-min, .irs--shiny .irs-max {
+  font-size: 0.68rem !important;
+  color: #94a3b8 !important;
+  background: transparent !important;
+}
+
+.form-label, label.control-label {
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  color: #334155 !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.form-control, .selectize-input {
+  border-radius: 8px !important;
+  border-color: var(--border-color) !important;
+  font-size: 0.88rem !important;
+  box-shadow: none !important;
+}
+
+.selectize-input.focus {
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+
+/* Accordion Controls */
+.accordion-button {
+  font-weight: 700 !important;
+  font-size: 0.92rem !important;
+  color: var(--secondary-navy) !important;
+  background-color: #f8fafc !important;
+  padding: 0.75rem 1rem !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #eff6ff !important;
+  color: var(--accent-blue) !important;
+}
+
+.accordion-body {
+  padding: 1rem !important;
+  background-color: #ffffff;
+}
+
+/* ------------------------------------------------------------------------------
+ * Responsive Tables & Plotly Widgets
+ * ------------------------------------------------------------------------------ */
+.plotly.html-widget {
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.table-responsive, .dataTables_wrapper {
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+
+.table-custom {
+  font-size: 0.88rem;
+}
+
+.table-custom th {
+  background-color: #f8fafc;
+  color: #334155;
+  font-weight: 700;
+  border-bottom: 2px solid var(--border-color);
+  padding: 0.65rem 0.75rem;
+}
+
+.table-custom td {
+  padding: 0.6rem 0.75rem;
+  vertical-align: middle;
+}
+
+/* ------------------------------------------------------------------------------
+ * Application Footer
+ * ------------------------------------------------------------------------------ */
+.app-footer {
+  margin-top: 2.5rem;
+  padding: 1.5rem 1rem;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.app-footer strong {
+  color: var(--secondary-navy);
+}
+
+/* ------------------------------------------------------------------------------
+ * Responsive Viewport Rules (Anti-Collision on Tablets & Laptops)
+ * ------------------------------------------------------------------------------ */
+@media (max-width: 992px) {
+  .navbar-nav {
+    gap: 0.2rem;
+  }
+  .nav-link {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.65rem !important;
+  }
+  .value-box-value {
+    font-size: 1.6rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 1.25rem 1.25rem;
+  }
+  .hero-banner h2 {
+    font-size: 1.35rem;
+  }
+  .metric-tile-value {
+    font-size: 1.35rem;
+  }
+}

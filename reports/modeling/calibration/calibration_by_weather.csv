@@ -1,0 +1,4 @@
+"Subgroup","Num_Flights","Mean_Predicted_Prob","Observed_Delay_Rate","Brier_Score","Calibration_Bias","Bias_Direction"
+"Clear / Low Weather Risk",1780,0.278,0.2888,0.1534,0.0108,"Well-Calibrated (±3%)"
+"High Adverse Weather",213,0.2867,0.2958,0.1655,0.0091,"Well-Calibrated (±3%)"
+"Moderate Weather Risk",135,0.3169,0.2667,0.1622,-0.0502,"Overestimates Risk"
